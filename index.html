@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astrological Star Position Predictor</title>
+  <!-- Link to the external CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Astrological Star Position Predictor</h1>
+    <p>Enter your personality traits to see predicted positions of the stars. This tool is purely for fun and does not reflect real astronomical data.</p>
+    <form id="predictionForm">
+      <label for="personality">Describe your personality:</label>
+      <textarea id="personality" name="personality" rows="4"
+        placeholder="Type your personality traits here (e.g., optimistic, adventurous...)"></textarea>
+      <button type="submit">Predict</button>
+    </form>
+    <div id="results" class="results hidden">
+      <h2>Predicted Star Positions</h2>
+      <table id="resultsTable">
+        <thead>
+          <tr>
+            <th>Star Sign</th>
+            <th>Position (°)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Results will be injected here by JavaScript -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <!-- Link to the external JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
